@@ -1,0 +1,12 @@
+{
+  "trial": 58,
+  "val_rmse": 0.5158566992480823,
+  "train_time": 0.13658271101303399,
+  "n_reservoir": 200,
+  "spectral_radius": 0.5,
+  "sparsity": 0.9,
+  "input_scale": 0.05,
+  "leak_rate": 0.1,
+  "ridge_alpha": 1.0,
+  "washout": 100
+}

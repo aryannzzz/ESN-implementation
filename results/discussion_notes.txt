@@ -1,0 +1,12 @@
+Discussion notes:
+- ESN RMSE: 0.4543  R2: 0.5396
+- Best deployable baseline: ARIMA (RMSE 0.6717)
+- Best overall baseline (incl. Persistence): Persistence (RMSE 0.1980)
+- ESN outperforms all DEPLOYABLE baselines: yes
+  (Persistence requires true y(t-1) and is NOT deployable as a soft sensor)
+- Residual ACF mean (lags 1-10): 0.3664 (max 0.9030)
+- Seed sensitivity stable (<=5% RMSE std): yes
+- Reservoir saturation fraction: 0.0000
+- Leak rate improved over leak=1.0: yes
+- Spectral radius >0.5 improved over 0.5: no
+- Best spectral radius: 0.5
